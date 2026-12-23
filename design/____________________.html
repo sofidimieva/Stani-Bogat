@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="bg" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стани богат — Начало</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2548fa1716a49410===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'tv-blue': '#071A52',
+        'on-tv-blue': '#FFFFFF',
+        'tv-blue-bright': '#0C2D7E',
+        'tv-silver': '#B8C4D9',
+        'tv-amber': '#EA7C00',
+        'on-tv-amber': '#323232',
+        'tv-gold-text': '#E5A93B',
+        'gold': '#E9C349',
+        'on-gold': '#241A00',
+        'gold-container': '#574500',
+        'on-gold-container': '#FFE088',
+        'royal-purple': '#4C1D6E',
+        'on-royal-purple': '#FFFFFF',
+        'studio-cyan': '#38BDF8',
+        'on-studio-cyan': '#001E2C',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'light-primary': '#350056',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4C1D6E',
+        'light-on-primary-container': '#F3DAFF',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED65B',
+        'light-on-secondary-container': '#241A00',
+        'light-tertiary': '#002232',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#003950',
+        'light-on-tertiary-container': '#C4E7FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#13183B',
+        'light-surface': '#FBF8FF',
+        'light-surface-dim': '#D4D7FF',
+        'light-surface-bright': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2FF',
+        'light-surface-container': '#EDECFF',
+        'light-surface-container-high': '#E6E6FF',
+        'light-surface-container-highest': '#DFE0FF',
+        'light-on-surface': '#13183B',
+        'light-surface-variant': '#EBDFED',
+        'light-on-surface-variant': '#4C444F',
+        'light-outline': '#7D7480',
+        'light-outline-variant': '#CEC3D1',
+        'light-inverse-surface': '#292E51',
+        'light-inverse-on-surface': '#F0EFFF',
+        'light-inverse-primary': '#E2B6FF',
+        'dark-primary': '#E2B6FF',
+        'dark-on-primary': '#471769',
+        'dark-primary-container': '#4C1D6E',
+        'dark-on-primary-container': '#F3DAFF',
+        'dark-secondary': '#E9C349',
+        'dark-on-secondary': '#3C2F00',
+        'dark-secondary-container': '#574500',
+        'dark-on-secondary-container': '#FFE088',
+        'dark-tertiary': '#7BD0FF',
+        'dark-on-tertiary': '#00354A',
+        'dark-tertiary-container': '#003950',
+        'dark-on-tertiary-container': '#C4E7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1033',
+        'dark-on-background': '#F0EFFF',
+        'dark-surface': '#0B1033',
+        'dark-surface-dim': '#050A2D',
+        'dark-surface-bright': '#32365B',
+        'dark-surface-container-lowest': '#050A2D',
+        'dark-surface-container-low': '#13183B',
+        'dark-surface-container': '#181C3F',
+        'dark-surface-container-high': '#22274A',
+        'dark-surface-container-highest': '#2D3256',
+        'dark-on-surface': '#F0EFFF',
+        'dark-surface-variant': '#4C444F',
+        'dark-on-surface-variant': '#CEC3D1',
+        'dark-outline': '#978D9A',
+        'dark-outline-variant': '#4C444F',
+        'dark-inverse-surface': '#DFE0FF',
+        'dark-inverse-on-surface': '#292E51',
+        'dark-inverse-primary': '#794A9B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Raleway"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen bg-gradient-to-b from-dark-surface-dim via-dark-surface to-dark-primary-container/40 flex flex-col items-center justify-center p-page-margin">
+
+    <!-- Main Landscape Hero Stage -->
+    <main class="w-full max-w-4xl mx-auto flex flex-col items-center justify-center gap-gutter-xl py-gutter-lg">
+
+      <!-- Iconic Medallion Logo -->
+      <div class="flex items-center justify-center">
+        <div class="p-3 rounded-full bg-dark-surface-container border-2 border-gold/60">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiutksvb1osj71Lna8sw7jpr-uK1IM6wELrLnaTZD7fXy7mHtzQmgTNPeJoLnIW6H7JbzqdllfV9GjRnMKNX8v8Nd7FKxiAGiJTvEC6ycXaOU0Cp7_0BClhyzel9hSmK8RMLy2BoNvaxD9XSizXGWz3VRPtKMuc-Rp3cE-5xNEZmI63vJ1iawOBSJwmadh3DULwnnhLHPuOM1Kg4Ayd7C9IzitOJ33YN_SjWhGt78y7EfyB3_69_kJwbc" alt="Лого на Стани богат" class="w-72 h-72 md:w-80 md:h-80 rounded-full object-cover border-2 border-dark-primary/60" data-stitch-original-src="31bfcdd27b10c129===../../uploads/gemini_generated_image_4f54a57c1431536c-57b6f6.jpg">
+        </div>
+      </div>
+
+      <!-- Primary Action Underneath Logo -->
+      <div class="flex items-center justify-center">
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-3 px-12 py-6 rounded-full bg-gold text-on-gold font-headline border-2 border-on-gold-container/30 hover:bg-on-gold-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">play_arrow</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md">Започни игра</span>
+        </button>
+      </div>
+
+    </main>
+
+  </div>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

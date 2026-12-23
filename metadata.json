@@ -1,0 +1,6 @@
+{
+  "name": "Стани богат",
+  "description": "Интерактивна телевизионна игра с въпроси на български език, 15 нива и три класически жокера.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
